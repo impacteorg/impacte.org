@@ -147,7 +147,7 @@ a.chip:hover, a.chip:focus-visible { transform: translateY(-3px); box-shadow: 0 
 .llegar-card { padding: 0; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease; scroll-margin-top: calc(var(--header-h) + 16px); }
 .llegar-card:hover { transform: translateY(-5px); }
 .llegar-btn { display: grid; justify-items: start; gap: 10px; width: 100%; padding: 30px 28px; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit; text-align: left; }
-.llegar-title { font-family: var(--fuente-titulo); font-size: 1.45rem; font-weight: 600; color: var(--azul); }
+.llegar-title { font-family: var(--fuente-titulo); font-size: 1.45rem; font-weight: 400; color: var(--azul); }
 .llegar-short { color: var(--texto); }
 .llegar-more { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 800; color: var(--morado); font-size: .95rem; }
 .llegar-more span { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #f1edf8; transition: transform .3s ease; }
@@ -232,7 +232,7 @@ body.modal-open { overflow: hidden; }
 
 /* Principios conservan sus colores en la cara frontal */
 .principio:has(.flip) { overflow: visible; min-height: 150px; }
-.principio .flip-face { align-items: flex-start; justify-content: flex-end; color: #fff; font-family: var(--fuente-titulo); font-size: 1.45rem; font-weight: 600; padding: 26px 22px; overflow: hidden; }
+.principio .flip-face { align-items: flex-start; justify-content: flex-end; color: #fff; font-family: var(--fuente-titulo); font-size: 1.45rem; font-weight: 400; padding: 26px 22px; overflow: hidden; }
 .principio .flip-face::after { content: ""; position: absolute; width: 150px; height: 150px; border-radius: 50%; right: -50px; top: -60px; background: rgba(255,255,255,.14); }
 .p1 .flip-face { background: linear-gradient(135deg, #0a86b8, #0b6f9a); }
 .p2 .flip-face { background: linear-gradient(135deg, #1f2166, #2c2f8a); }
