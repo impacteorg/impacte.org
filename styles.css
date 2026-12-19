@@ -430,3 +430,8 @@ ul, ol { margin: 0; padding: 0; }
 }
 
 @media (max-width: 640px) { .footer-bottom { padding-bottom: 92px; } }
+
+/* ---------- Sin desplazamiento horizontal en celular ----------
+   Las tarjetas 3D de "Nuestros principios" agrandan el ancho de la página en móvil.
+   Se recorta solo el contenido principal: el encabezado fijo, los modales y los botones flotantes no se ven afectados. */
+main { overflow-x: hidden; overflow-x: clip; }
