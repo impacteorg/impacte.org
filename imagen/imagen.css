@@ -131,3 +131,31 @@
 }
 /* Logo transparente en fondos oscuros (sin rectángulo negro) */
 .im-hero-logo img, .im-contact-logo, .im-footer .footer-brand img { mix-blend-mode: screen; }
+
+/* ---------- En nuestras capacitaciones ---------- */
+.im-training { background: #fff; }
+.im-training .section-head h2 { font-family: var(--fuente-titulo); font-weight: 400; }
+.im-training-figure { margin: 0 auto; max-width: 960px; }
+.im-training-btn { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; position: relative; border-radius: 28px; overflow: hidden; box-shadow: 0 34px 70px -40px rgba(40, 40, 90, .55); }
+.im-training-btn img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.im-training-btn:hover img { transform: scale(1.035); }
+.im-training-btn:focus-visible { outline: 4px solid #8f86d6; outline-offset: 4px; }
+.im-training-zoom { position: absolute; right: 16px; bottom: 16px; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: rgba(5,5,12,.62); color: #fff; backdrop-filter: blur(4px); transition: transform .25s, background .25s; }
+.im-training-zoom svg { width: 24px; height: 24px; }
+.im-training-btn:hover .im-training-zoom { transform: scale(1.08); background: rgba(91,111,196,.85); }
+.im-training-figure figcaption { margin-top: 16px; text-align: center; font-family: var(--fuente-titulo); font-style: italic; font-size: 1.2rem; color: #4a4f6b; }
+
+/* Foto ampliada */
+.im-lightbox { position: fixed; inset: 0; z-index: 400; display: grid; place-items: center; padding: 20px; }
+.im-lightbox[hidden] { display: none; }
+.im-lightbox-backdrop { position: absolute; inset: 0; background: rgba(5, 5, 12, .86); backdrop-filter: blur(6px); animation: fade .25s ease; }
+.im-lightbox-figure { position: relative; margin: 0; max-width: min(1200px, 100%); animation: pop .3s ease; }
+.im-lightbox-figure img { display: block; width: 100%; height: auto; max-height: 82vh; object-fit: contain; border-radius: 18px; box-shadow: 0 40px 90px -30px rgba(0,0,0,.8); }
+.im-lightbox-figure figcaption { margin-top: 12px; text-align: center; color: #e3e5f5; font-family: var(--fuente-titulo); font-style: italic; font-size: 1.15rem; }
+.im-lightbox-close { position: absolute; top: -14px; right: -14px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; color: #1f2166; cursor: pointer; display: grid; place-items: center; box-shadow: 0 10px 24px -10px rgba(0,0,0,.6); z-index: 1; }
+.im-lightbox-close svg { width: 20px; height: 20px; }
+@media (max-width: 640px) {
+  .im-training-btn { border-radius: 20px; }
+  .im-lightbox { padding: 14px; }
+  .im-lightbox-close { top: -12px; right: -4px; }
+}

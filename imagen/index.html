@@ -28,9 +28,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261219j">
-  <link rel="stylesheet" href="../styles-v2.css?v=20261219j">
-  <link rel="stylesheet" href="imagen.css?v=20261219j">
+  <link rel="stylesheet" href="../styles.css?v=20261219k">
+  <link rel="stylesheet" href="../styles-v2.css?v=20261219k">
+  <link rel="stylesheet" href="imagen.css?v=20261219k">
 
   <script type="application/ld+json">
   {
@@ -164,6 +164,23 @@
       </div>
     </section>
 
+    <!-- ======= EN NUESTRAS CAPACITACIONES ======= -->
+    <section class="section im-training" id="capacitaciones">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Impacte Con Imagen</p>
+          <h2>En nuestras capacitaciones</h2>
+        </div>
+        <figure class="im-training-figure reveal">
+          <button type="button" class="im-training-btn" data-lightbox="../assets/img/capacitacion-imagen.webp" data-caption="Una de nuestras capacitaciones" aria-label="Ver la foto de la capacitación en grande">
+            <img src="../assets/img/capacitacion-imagen.webp" alt="Grupo de personas en una de las capacitaciones de Impacte Con Imagen" width="1024" height="576" loading="lazy" decoding="async">
+            <span class="im-training-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1v2H7v2h2v2h2v-2h2V9h-2V7H9z"/></svg></span>
+          </button>
+          <figcaption>Una de nuestras capacitaciones</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <!-- ======= FUNDADORA ======= -->
     <section class="section im-founder" id="equipo">
       <div class="container">
@@ -173,12 +190,14 @@
         </div>
         <article class="im-founder-card reveal">
           <!--
-            FOTO: para poner la foto real basta con reemplazar el archivo
-            ../assets/img/fundadora-imagen.webp por la foto (mismo nombre).
-            Cuando llegue el nombre y el cargo, se escriben en .im-founder-name y .im-founder-role.
+            FOTO: para cambiar la foto basta con reemplazar el archivo
+            ../assets/img/fundadora-imagen.webp (mismo nombre).
+            NOMBRE Y CARGO: cuando se conozcan, escribir el nombre dentro de
+            <p class="im-founder-name" hidden></p> y quitar el atributo "hidden";
+            el cargo va en <p class="im-founder-role">.</p>
           -->
           <div class="im-founder-photo">
-            <img src="../assets/img/fundadora-imagen.webp" alt="Espacio reservado para la foto de la fundadora de Impacte Con Imagen" width="800" height="800" loading="lazy">
+            <img src="../assets/img/fundadora-imagen.webp" alt="Fundadora de Impacte Con Imagen" width="800" height="800" loading="lazy">
           </div>
           <div class="im-founder-info">
             <p class="im-founder-brand">Impacte Con Imagen</p>
@@ -278,11 +297,23 @@
     </div>
   </div>
 
+  <!-- Foto ampliada -->
+  <div class="im-lightbox" id="lightbox" hidden>
+    <div class="im-lightbox-backdrop" data-lb-close></div>
+    <figure class="im-lightbox-figure" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+      <button type="button" class="im-lightbox-close" data-lb-close aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>
+      </button>
+      <img id="lightbox-img" src="../assets/img/capacitacion-imagen.webp" alt="Grupo de personas en una de las capacitaciones de Impacte Con Imagen" width="1024" height="576">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
   <button type="button" class="to-top" id="to-top" aria-label="Volver arriba" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4 4 12l1.4 1.4L11 7.8V20h2V7.8l5.6 5.6L20 12z"/></svg>
   </button>
 
-  <script src="../script.js?v=20261219j" defer></script>
-  <script src="imagen.js?v=20261219j" defer></script>
+  <script src="../script.js?v=20261219k" defer></script>
+  <script src="imagen.js?v=20261219k" defer></script>
 </body>
 </html>

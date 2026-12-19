@@ -31,3 +31,32 @@
   modal.addEventListener('click', function (e) { if (e.target.closest('[data-close]')) close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 })();
+
+// Foto ampliada (lightbox)
+(function () {
+  'use strict';
+  var lb = document.getElementById('lightbox');
+  if (!lb) return;
+  var img = document.getElementById('lightbox-img');
+  var cap = document.getElementById('lightbox-caption');
+  var last = null;
+  function open(btn) {
+    last = btn;
+    img.src = btn.getAttribute('data-lightbox');
+    cap.textContent = btn.getAttribute('data-caption') || '';
+    lb.hidden = false;
+    document.body.classList.add('modal-open');
+    lb.querySelector('.im-lightbox-close').focus();
+  }
+  function close() {
+    if (lb.hidden) return;
+    lb.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (last) last.focus({ preventScroll: true });
+  }
+  document.querySelectorAll('[data-lightbox]').forEach(function (btn) {
+    btn.addEventListener('click', function () { open(btn); });
+  });
+  lb.addEventListener('click', function (e) { if (e.target.closest('[data-lb-close]')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
