@@ -181,6 +181,10 @@
 .im-lightbox-count { display: inline-block; margin-left: 8px; font-family: var(--fuente-texto); font-style: normal; font-size: .85rem; color: #aeb3d4; }
 .im-lightbox-figure img.is-changing { animation: lbFade .35s ease; }
 @keyframes lbFade { from { opacity: .25; transform: scale(.985); } to { opacity: 1; transform: none; } }
+/* Dos fotos nuevas: fila inferior; la foto llena su tarjeta aunque las columnas tengan distinto ancho */
+@media (min-width: 901px) {
+  .im-gallery-item:nth-child(n+4) .im-training-btn img { height: 100%; aspect-ratio: auto; }
+}
 @media (max-width: 900px) {
   .im-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 16px; }
   .im-gallery-main { grid-column: 1 / 3; grid-row: auto; }
