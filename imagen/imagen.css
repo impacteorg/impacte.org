@@ -197,3 +197,53 @@
   .im-gallery .im-training-btn img, .im-gallery-main .im-training-btn img { aspect-ratio: 3 / 2; }
 }
 @media (prefers-reduced-motion: reduce) { .im-lightbox-figure img.is-changing { animation: none; } }
+
+/* ---------- Tema claro y elegante para tarjetas y secciones (dic 2026) ---------- */
+/* Servicios */
+.im-services { background: linear-gradient(180deg, #f7f6fc 0%, #eef3fb 100%); color: #23264a; overflow: hidden; }
+.im-services::before, .im-services::after { content: ""; position: absolute; width: 520px; height: 520px; border-radius: 50%; pointer-events: none; filter: blur(10px); }
+.im-services::before { top: -220px; left: -180px; background: radial-gradient(closest-side, rgba(59,131,218,.14), transparent 70%); }
+.im-services::after { bottom: -240px; right: -180px; background: radial-gradient(closest-side, rgba(116,89,166,.14), transparent 70%); }
+.im-services .container { position: relative; }
+.im-services .eyebrow-light { color: var(--im-morado-oscuro); }
+.im-services .section-head h2 { color: #1f2166; }
+.im-services .section-head p { color: #555a76; }
+.im-service { background: #fff; border: 1px solid #e4e2f2; color: #23264a;
+  box-shadow: 0 1px 2px rgba(31,33,102,.04), 0 14px 34px -22px rgba(59,80,150,.35); }
+.im-service::before { height: 4px; transform: scaleX(1); opacity: .55; transition: opacity .3s ease; }
+.im-service::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; opacity: 0; transition: opacity .35s ease;
+  background: linear-gradient(160deg, rgba(59,131,218,.07), rgba(116,89,166,.09)); }
+.im-service > * { position: relative; z-index: 1; }
+.im-service:hover, .im-service:focus-visible { transform: translateY(-6px); border-color: #c9c4ea; background: #fff;
+  box-shadow: 0 26px 50px -26px rgba(84,71,122,.45), 0 0 0 1px rgba(116,89,166,.12); }
+.im-service:hover::before, .im-service:focus-visible::before { opacity: 1; }
+.im-service:hover::after, .im-service:focus-visible::after { opacity: 1; }
+.im-service:active { transform: translateY(-2px) scale(.99); }
+.im-service:focus-visible { outline: 3px solid #8f86d6; outline-offset: 3px; }
+.im-num { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; font-size: 1.2rem;
+  background: linear-gradient(135deg, #eaf2fc, #f0ebf9); color: #3b6fc4; -webkit-text-fill-color: currentColor;
+  border: 1px solid #e1e3f3; transition: background .3s ease, color .3s ease, transform .3s ease; margin-bottom: 6px; }
+.im-service:hover .im-num, .im-service:focus-visible .im-num { background: var(--im-degradado); color: #fff; transform: rotate(-4deg) scale(1.04); }
+.im-name { color: #23266b; }
+.im-detail { color: #555a76; }
+.im-go { display: inline-flex; align-items: center; gap: 6px; color: var(--im-morado); }
+.im-service:hover .im-go, .im-service:focus-visible .im-go { color: #3b6fc4; transform: translateX(4px); }
+
+/* Contacto */
+.im-contact-panel { background: linear-gradient(135deg, #ffffff 0%, #f3f1fb 55%, #eaf2fc 100%); color: #23264a;
+  border: 1px solid #e3e0f1; box-shadow: 0 30px 70px -42px rgba(84,71,122,.5); }
+.im-contact-panel::before { background: radial-gradient(closest-side at 92% 18%, rgba(116,89,166,.12), transparent 70%), radial-gradient(closest-side at 6% 100%, rgba(59,131,218,.12), transparent 70%); }
+.im-contact-panel .im-kicker { color: var(--im-morado-oscuro); }
+.im-contact-panel h2 { color: #1f2166; }
+.im-contact-panel p { color: #4a4f6b; }
+.im-contact-panel .btn-ghost-light { background: #fff; color: #3b4f9e; border-color: #cfd3ec; }
+.im-contact-panel .btn-ghost-light:hover { background: #f1f3fc; border-color: var(--im-azul); transform: translateY(-2px); }
+.im-contact-logo { mix-blend-mode: normal; }
+
+/* Pie de página claro */
+.im-footer { background: linear-gradient(180deg, #f6f5fb, #eef2fa); color: #4a4f6b; border-top: 1px solid #e3e0f1; }
+.im-footer h2 { color: var(--im-morado-oscuro); }
+.im-footer a { color: #2f3568; }
+.im-footer a:hover { color: var(--im-azul); }
+.im-footer .footer-brand img { mix-blend-mode: normal; }
+.im-footer .footer-bottom { border-top-color: #dedbee; }
