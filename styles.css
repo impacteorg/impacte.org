@@ -27,8 +27,8 @@
   --sombra-suave: 0 8px 24px -14px rgba(31, 33, 102, 0.22);
   --arcoiris: linear-gradient(90deg, #fb3203 0%, #fbc509 18%, #c9d62f 34%, #46a736 50%, #0694ca 68%, #2a2a9c 84%, #69118d 100%);
 
-  --fuente-titulo: "Fraunces", Georgia, "Times New Roman", serif;
-  --fuente-texto: "Nunito Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --fuente-titulo: "Playfair Display", Georgia, "Times New Roman", serif;
+  --fuente-texto: "Montserrat", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --header-h: 84px;
 }
 
