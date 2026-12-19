@@ -28,9 +28,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261219k">
-  <link rel="stylesheet" href="../styles-v2.css?v=20261219k">
-  <link rel="stylesheet" href="imagen.css?v=20261219k">
+  <link rel="stylesheet" href="../styles.css?v=20261219l">
+  <link rel="stylesheet" href="../styles-v2.css?v=20261219l">
+  <link rel="stylesheet" href="imagen.css?v=20261219l">
 
   <script type="application/ld+json">
   {
@@ -171,13 +171,30 @@
           <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Impacte Con Imagen</p>
           <h2>En nuestras capacitaciones</h2>
         </div>
-        <figure class="im-training-figure reveal">
-          <button type="button" class="im-training-btn" data-lightbox="../assets/img/capacitacion-imagen.webp" data-caption="Una de nuestras capacitaciones" aria-label="Ver la foto de la capacitación en grande">
-            <img src="../assets/img/capacitacion-imagen.webp" alt="Grupo de personas en una de las capacitaciones de Impacte Con Imagen" width="1024" height="576" loading="lazy" decoding="async">
-            <span class="im-training-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1v2H7v2h2v2h2v-2h2V9h-2V7H9z"/></svg></span>
-          </button>
-          <figcaption>Una de nuestras capacitaciones</figcaption>
-        </figure>
+        <div class="im-gallery">
+          <figure class="im-gallery-item im-gallery-main reveal">
+            <button type="button" class="im-training-btn" data-lightbox="../assets/img/capacitacion-graduacion.webp" data-caption="Graduación de una de nuestras capacitaciones" aria-label="Ver en grande: graduación de una de nuestras capacitaciones">
+              <img src="../assets/img/capacitacion-graduacion.webp" alt="Grupo de estudiantes con uniforme y gorro de chef sosteniendo sus certificados en una graduación" width="1024" height="683" loading="lazy" decoding="async">
+              <span class="im-training-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1v2H7v2h2v2h2v-2h2V9h-2V7H9z"/></svg></span>
+            </button>
+            <figcaption>Graduación de una de nuestras capacitaciones</figcaption>
+          </figure>
+          <figure class="im-gallery-item reveal" data-delay="120">
+            <button type="button" class="im-training-btn" data-lightbox="../assets/img/capacitacion-imagen.webp" data-caption="Una de nuestras capacitaciones" aria-label="Ver en grande: una de nuestras capacitaciones">
+              <img src="../assets/img/capacitacion-imagen.webp" alt="Grupo de personas en una de las capacitaciones de Impacte Con Imagen" width="1024" height="576" loading="lazy" decoding="async">
+              <span class="im-training-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1v2H7v2h2v2h2v-2h2V9h-2V7H9z"/></svg></span>
+            </button>
+            <figcaption>Una de nuestras capacitaciones</figcaption>
+          </figure>
+          <figure class="im-gallery-item reveal" data-delay="240">
+            <button type="button" class="im-training-btn" data-lightbox="../assets/img/capacitacion-grupo.webp" data-caption="Una de nuestras capacitaciones" aria-label="Ver en grande: una de nuestras capacitaciones">
+              <img src="../assets/img/capacitacion-grupo.webp" alt="Grupo de estudiantes con uniforme de chef en una de las capacitaciones de Impacte Con Imagen" width="960" height="539" loading="lazy" decoding="async">
+              <span class="im-training-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1v2H7v2h2v2h2v-2h2V9h-2V7H9z"/></svg></span>
+            </button>
+            <figcaption>Una de nuestras capacitaciones</figcaption>
+          </figure>
+        </div>
+        <p class="im-gallery-hint reveal">Toca una foto para verla en grande.</p>
       </div>
     </section>
 
@@ -304,8 +321,14 @@
       <button type="button" class="im-lightbox-close" data-lb-close aria-label="Cerrar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>
       </button>
+      <button type="button" class="im-lightbox-nav im-lightbox-prev" data-lb-prev aria-label="Foto anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.4 4.6 8 12l7.4 7.4 1.4-1.4L10.8 12l6-6z"/></svg>
+      </button>
+      <button type="button" class="im-lightbox-nav im-lightbox-next" data-lb-next aria-label="Foto siguiente">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m8.6 4.6-1.4 1.4 6 6-6 6 1.4 1.4L16 12z"/></svg>
+      </button>
       <img id="lightbox-img" src="../assets/img/capacitacion-imagen.webp" alt="Grupo de personas en una de las capacitaciones de Impacte Con Imagen" width="1024" height="576">
-      <figcaption id="lightbox-caption"></figcaption>
+      <figcaption><span id="lightbox-caption"></span> <span class="im-lightbox-count" id="lightbox-count"></span></figcaption>
     </figure>
   </div>
 
@@ -313,7 +336,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4 4 12l1.4 1.4L11 7.8V20h2V7.8l5.6 5.6L20 12z"/></svg>
   </button>
 
-  <script src="../script.js?v=20261219k" defer></script>
-  <script src="imagen.js?v=20261219k" defer></script>
+  <script src="../script.js?v=20261219l" defer></script>
+  <script src="imagen.js?v=20261219l" defer></script>
 </body>
 </html>

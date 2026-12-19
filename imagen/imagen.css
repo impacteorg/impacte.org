@@ -159,3 +159,41 @@
   .im-lightbox { padding: 14px; }
   .im-lightbox-close { top: -12px; right: -4px; }
 }
+
+/* ---------- Galería de capacitaciones ---------- */
+.im-gallery { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: 22px; max-width: 1120px; margin: 0 auto; }
+.im-gallery-item { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+.im-gallery-main { grid-row: 1 / 3; }
+.im-gallery .im-training-btn { flex: 1; border-radius: 26px; background: #0b0b16; }
+.im-gallery .im-training-btn img { height: 100%; aspect-ratio: auto; object-fit: cover; }
+.im-gallery-main .im-training-btn img { aspect-ratio: 3 / 2; }
+.im-gallery-item figcaption { margin-top: 12px; text-align: center; font-family: var(--fuente-titulo); font-style: italic; font-size: 1.12rem; color: #4a4f6b; }
+.im-gallery-main figcaption { font-size: 1.3rem; }
+.im-gallery .im-training-btn::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); pointer-events: none; transition: box-shadow .3s; }
+.im-gallery .im-training-btn:hover::after { box-shadow: inset 0 0 0 3px rgba(122, 92, 171, .55); }
+.im-gallery-hint { margin: 26px 0 0; text-align: center; color: #6a6f8c; font-size: .95rem; }
+
+.im-lightbox-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: #1f2166; cursor: pointer; display: grid; place-items: center; box-shadow: 0 10px 24px -10px rgba(0,0,0,.6); z-index: 2; transition: background .2s, transform .2s; }
+.im-lightbox-nav svg { width: 26px; height: 26px; }
+.im-lightbox-nav:hover { background: #fff; transform: translateY(-50%) scale(1.06); }
+.im-lightbox-prev { left: -26px; }
+.im-lightbox-next { right: -26px; }
+.im-lightbox-count { display: inline-block; margin-left: 8px; font-family: var(--fuente-texto); font-style: normal; font-size: .85rem; color: #aeb3d4; }
+.im-lightbox-figure img.is-changing { animation: lbFade .35s ease; }
+@keyframes lbFade { from { opacity: .25; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (max-width: 900px) {
+  .im-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 16px; }
+  .im-gallery-main { grid-column: 1 / 3; grid-row: auto; }
+  .im-gallery .im-training-btn img { aspect-ratio: 16 / 10; height: auto; }
+  .im-gallery-main .im-training-btn img { aspect-ratio: 3 / 2; }
+  .im-lightbox-prev { left: 6px; }
+  .im-lightbox-next { right: 6px; }
+  .im-lightbox-nav { width: 44px; height: 44px; background: rgba(255,255,255,.85); }
+}
+@media (max-width: 560px) {
+  .im-gallery { grid-template-columns: 1fr; }
+  .im-gallery-main { grid-column: auto; }
+  .im-gallery .im-training-btn { border-radius: 20px; }
+  .im-gallery .im-training-btn img, .im-gallery-main .im-training-btn img { aspect-ratio: 3 / 2; }
+}
+@media (prefers-reduced-motion: reduce) { .im-lightbox-figure img.is-changing { animation: none; } }
