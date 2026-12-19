@@ -13,7 +13,7 @@
     lastFocus = btn;
     title.textContent = s;
     text.textContent = 'Escríbenos por WhatsApp para conocer más sobre este servicio de Impacte Con Imagen.';
-    wa.href = 'https://wa.me/573005083262?text=' + encodeURIComponent('Hola, quisiera información sobre el servicio de ' + s + ' de Impacte Con Imagen.');
+    wa.href = 'https://wa.me/573102181748?text=' + encodeURIComponent('Hola, quisiera información sobre el servicio de ' + s + ' de Impacte Con Imagen.');
     modal.hidden = false;
     document.body.classList.add('modal-open');
     var c = modal.querySelector('.modal-close');
