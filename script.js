@@ -4,7 +4,7 @@
   document.documentElement.classList.remove('no-js');
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var WA = 'https://wa.me/573005083262';
+  var WA = 'https://wa.me/573005093262';
   function waLink(msg) { return WA + '?text=' + encodeURIComponent(msg); }
 
   // Menú móvil
