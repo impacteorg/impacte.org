@@ -20,6 +20,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logo de Impacte Psicología personalizada">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Impacte | Impacte Psicología e Impacte Con Imagen">
+  <meta name="twitter:description" content="Elige entre Impacte Psicología e Impacte Con Imagen, asesorías y capacitaciones empresariales.">
+  <meta name="twitter:image" content="https://impacte.org/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="Logo de Impacte Psicología personalizada">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -49,13 +53,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://impacte.org/#organizacion",
+    "name": "Impacte",
+    "alternateName": "Impacte Grupo Empresarial",
+    "url": "https://impacte.org/",
+    "logo": "https://impacte.org/assets/logo.jpg",
+    "image": "https://impacte.org/assets/og-image.jpg",
+    "subOrganization": [
+      { "@id": "https://impacte.org/psicologia/#organizacion" },
+      { "@id": "https://impacte.org/imagen/#organizacion" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Impacte",
     "url": "https://impacte.org/",
     "hasPart": [
       { "@type": "WebPage", "name": "Impacte Psicología", "url": "https://impacte.org/psicologia/" },
       { "@type": "WebPage", "name": "Impacte Con Imagen", "url": "https://impacte.org/imagen/" }
-    ]
+    ],
+    "alternateName": "impacte.org",
+    "inLanguage": "es",
+    "publisher": { "@id": "https://impacte.org/#organizacion" }
   }
   </script>
 </head>
