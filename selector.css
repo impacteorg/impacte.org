@@ -87,3 +87,9 @@ img { max-width: 100%; height: auto; }
   .sel-blob, .sel-head, .sel-card, .sel-foot { animation: none; }
   .sel-card, .sel-logo img { transition: none; }
 }
+
+/* Crédito del creador del sitio (JGC Team) */
+.sel-foot .sel-credit { font-style: normal; font-family: var(--fuente-texto); font-size: .8rem; letter-spacing: .06em; margin-top: 10px; color: #7a7e99; }
+.sel-foot .sel-credit a { color: #3d4270; font-weight: 600; text-decoration: none; padding-bottom: 1px; border-bottom: 1px solid rgba(61,66,112,.35); transition: color .25s ease, border-color .25s ease; }
+.sel-foot .sel-credit a:hover, .sel-foot .sel-credit a:focus-visible { color: #1f2350; border-bottom-color: #1f2350; }
+.sel-foot .sel-credit a:focus-visible { outline: 2px solid #3d4270; outline-offset: 3px; border-radius: 2px; }

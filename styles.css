@@ -435,3 +435,9 @@ ul, ol { margin: 0; padding: 0; }
    Las tarjetas 3D de "Nuestros principios" agrandan el ancho de la página en móvil.
    Se recorta solo el contenido principal: el encabezado fijo, los modales y los botones flotantes no se ven afectados. */
 main { overflow-x: hidden; overflow-x: clip; }
+
+/* Crédito del creador del sitio (JGC Team) */
+.footer-credit { margin: 8px 0 0; font-family: var(--fuente-texto); font-size: .8rem; letter-spacing: .06em; color: #9a9dc4; }
+.site-footer .footer-credit a { color: #e6e7f5; font-weight: 600; text-decoration: none; padding-bottom: 1px; border-bottom: 1px solid rgba(230,231,245,.35); transition: color .25s ease, border-color .25s ease, letter-spacing .25s ease; }
+.site-footer .footer-credit a:hover, .site-footer .footer-credit a:focus-visible { color: #fff; border-bottom-color: #fff; letter-spacing: .03em; text-decoration: none; }
+.footer-credit a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 2px; }

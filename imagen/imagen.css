@@ -251,3 +251,9 @@
 .im-footer a:hover { color: var(--im-azul); }
 .im-footer .footer-brand img { mix-blend-mode: normal; }
 .im-footer .footer-bottom { border-top-color: #dedbee; }
+
+/* Crédito del creador del sitio (JGC Team) */
+.im-footer .footer-credit { color: #6a6f8c; }
+.im-footer .footer-credit a { color: #7459a6; border-bottom-color: rgba(116,89,166,.4); }
+.im-footer .footer-credit a:hover, .im-footer .footer-credit a:focus-visible { color: #3b83da; border-bottom-color: #3b83da; }
+.im-footer .footer-credit a:focus-visible { outline-color: #3b83da; }
