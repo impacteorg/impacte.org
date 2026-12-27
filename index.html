@@ -32,23 +32,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="selector.css?v=20261226a">
+  <link rel="stylesheet" href="selector.css?v=20261226b">
 
-  <script>
-    /* Enlaces antiguos como impacte.org/#servicios apuntaban a secciones de psicología: se envían a /psicologia/ */
-    (function () {
-      var h = location.hash;
-      if (!h || h.length < 2) return;
-      var id;
-      try { id = decodeURIComponent(h.slice(1)); } catch (e) { id = h.slice(1); }
-      var psi = ['inicio','nosotros','servicio-clinica','servicio-educativa','servicio-deportiva','servicio-organizacional','clinica-empresarial','servicios','proceso','como-llegar','clientes','aliados','ubicacion','contacto'];
-      if (psi.indexOf(id) !== -1 || /^(servicio|detalle|llegar)-/.test(id)) {
-        location.replace('psicologia/' + h);
-      } else if (id === 'equipo' || id === 'impacte-con-imagen') {
-        location.replace('imagen/' + (id === 'impacte-con-imagen' ? '' : h));
-      }
-    })();
-  </script>
+  <script src="selector.js?v=20261226b"></script>
 
   <script type="application/ld+json">
   {
